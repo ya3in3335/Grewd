@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T20:18:01.802Z",
+  "generated": "2026-11-29T07:40:24.014Z",
   "currency": {
     "source": "ExchangeRate-API",
-    "updated": "2026-11-28T00:02:31.000Z",
+    "updated": "2026-11-29T00:02:31.000Z",
     "dzdPer": {
       "EUR": 150.3759,
       "USD": 137.099,
@@ -15,12 +15,12 @@
       "QAR": 37.6634,
       "TND": 45.0065,
       "MAD": 13.6924,
-      "CNY": 20.5508
+      "CNY": 20.5385
     }
   },
   "gold": {
     "source": "gold-api.com (السعر العالمي)",
-    "updated": "2026-11-28T20:17:56Z",
+    "updated": "2026-11-29T07:39:57Z",
     "usdPerOz": 3650,
     "dzdPerGram": {
       "k24": 16089,
