@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T07:40:24.014Z",
+  "generated": "2026-11-29T20:40:35.641Z",
   "currency": {
     "source": "ExchangeRate-API",
     "updated": "2026-11-29T00:02:31.000Z",
@@ -20,12 +20,12 @@
   },
   "gold": {
     "source": "gold-api.com (السعر العالمي)",
-    "updated": "2026-11-29T07:39:57Z",
-    "usdPerOz": 3650,
+    "updated": "2026-11-29T20:40:28Z",
+    "usdPerOz": 3668.5,
     "dzdPerGram": {
-      "k24": 16089,
-      "k21": 14078,
-      "k18": 12066
+      "k24": 16170,
+      "k21": 14149,
+      "k18": 12128
     }
   }
 }
